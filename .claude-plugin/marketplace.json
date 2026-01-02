@@ -1,0 +1,25 @@
+{
+  "name": "wildcard",
+  "owner": {
+    "name": "wildcard"
+  },
+  "metadata": {
+    "description": "Wildcard's Claude Code plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "shell-ergonomics-skills",
+      "source": {
+        "source": "github",
+        "repo": "wildcard/shell-ergonomics-skills"
+      },
+      "description": "Shell ergonomics plugin: AI-powered statusline, session tracking, summaries, and developer experience tools",
+      "version": "1.0.0",
+      "author": {
+        "name": "wildcard"
+      },
+      "license": "MIT",
+      "keywords": ["statusline", "starship", "ai-summary", "hooks", "shell", "ergonomics"]
+    }
+  ]
+}
