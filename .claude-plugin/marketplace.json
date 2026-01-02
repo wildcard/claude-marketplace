@@ -14,7 +14,7 @@
         "repo": "wildcard/shell-ergonomics-skills"
       },
       "description": "Shell ergonomics plugin: AI-powered statusline, session tracking, summaries, and developer experience tools",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "wildcard"
       },
